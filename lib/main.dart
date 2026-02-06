@@ -1,5 +1,5 @@
 
-import 'package:exp_app/expenses.dart';
+import 'package:exp_app/widgets/expenses.dart';
 import 'package:flutter/material.dart';
 
 void main() {
