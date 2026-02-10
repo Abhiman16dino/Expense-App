@@ -36,5 +36,4 @@ class ExpensesItem extends StatelessWidget{
       ),
     );
   }
-  
 }
